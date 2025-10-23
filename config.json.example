@@ -1,0 +1,12 @@
+{
+  "api_key": "your-api-key-here",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "llm_model": "qwen-flash",
+  "embedding_model": "text-embedding-v4",
+  "target_language": "中文",
+  "batch_size": 20,
+  "temperature": 0.3,
+  "rag_top_k": 10,
+  "chroma_dir": "./chroma_db",
+  "data_dir": "./data"
+}

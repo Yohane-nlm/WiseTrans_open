@@ -1,0 +1,28 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="64" height="64" rx="12" fill="url(#bg)"/>
+  
+  <!-- 简化的书本图标 -->
+  <g transform="translate(12, 16)">
+    <!-- 左页 -->
+    <path d="M 2 4 Q 2 2, 4 2 L 18 2 L 18 30 L 4 30 Q 2 30, 2 28 Z" 
+          fill="white" opacity="0.9"/>
+    <!-- 右页 -->
+    <path d="M 22 2 L 36 2 Q 38 2, 38 4 L 38 28 Q 38 30, 36 30 L 22 30 Z" 
+          fill="white" opacity="0.9"/>
+    <!-- 书脊 -->
+    <rect x="18" y="2" width="4" height="28" fill="white" opacity="0.95"/>
+  </g>
+  
+  <!-- AI 星星 -->
+  <circle cx="48" cy="24" r="2" fill="#ffd700" opacity="0.9"/>
+  <path d="M 48,19 L 48.5,22 L 52,24 L 48.5,26 L 48,29 L 47.5,26 L 44,24 L 47.5,22 Z" 
+        fill="#ffd700" opacity="0.8"/>
+</svg>
